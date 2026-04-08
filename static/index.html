@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dragonfall Chess</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel left-panel">
+        <h1>Dragonfall Chess</h1>
+        <p class="subtitle">A fantasy duel with tournament rules.</p>
+
+        <div class="pill-row">
+          <span class="pill" id="turn-pill">Turn: White</span>
+          <span class="pill" id="state-pill">State: Ongoing</span>
+        </div>
+
+        <div class="capture-panel">
+          <h2>Captured by White</h2>
+          <div id="captured-white" class="captured-row"></div>
+        </div>
+
+        <div class="capture-panel">
+          <h2>Captured by Black</h2>
+          <div id="captured-black" class="captured-row"></div>
+        </div>
+
+        <div class="button-stack">
+          <button id="flip-board" type="button">Flip Board</button>
+          <button id="reset" type="button">New Match</button>
+        </div>
+      </section>
+
+      <section class="board-column">
+        <div id="clock-black-wrap" class="clock">
+          <span class="clock-label">Black</span>
+          <span id="black-clock" class="clock-time">30:00</span>
+        </div>
+
+        <div id="board" class="board" aria-label="Chess board"></div>
+
+        <div id="banner" class="banner" aria-live="polite"></div>
+
+        <div id="clock-white-wrap" class="clock">
+          <span class="clock-label">White</span>
+          <span id="white-clock" class="clock-time">30:00</span>
+        </div>
+      </section>
+
+      <section class="panel right-panel">
+        <h2>Move History</h2>
+        <ol id="history" class="history"></ol>
+      </section>
+    </main>
+
+    <script type="module" src="/static/js/app.js"></script>
+  </body>
+</html>
